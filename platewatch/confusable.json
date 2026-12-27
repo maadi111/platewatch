@@ -1,0 +1,112 @@
+{
+ "2-Axle Truck": [
+  "3-Axle Truck",
+  "Suzuki Ravi",
+  "Toyota Hilux"
+ ],
+ "3-Axle Truck": [
+  "2-Axle Truck",
+  "Articulated Truck"
+ ],
+ "Articulated Truck": [
+  "3-Axle Truck"
+ ],
+ "Bus": [
+  "Toyota Coaster"
+ ],
+ "Daewoo Racer": [
+  "Toyota Corolla"
+ ],
+ "Daihatsu Charade": [
+  "Daihatsu Cuore",
+  "Suzuki FX",
+  "Suzuki Mehran",
+  "Toyota Corolla"
+ ],
+ "Daihatsu Cuore": [
+  "Daihatsu Charade",
+  "Suzuki Alto",
+  "Suzuki Cultus",
+  "Suzuki Mehran",
+  "Toyota Passo"
+ ],
+ "Daihatsu Mira": [
+  "Toyota Vitz"
+ ],
+ "Honda City": [
+  "Honda Civic"
+ ],
+ "Honda Civic": [
+  "Honda City",
+  "Toyota Corolla"
+ ],
+ "Honda N-Box": [
+  "Honda N-Wagon"
+ ],
+ "Honda N-Wagon": [
+  "Honda N-Box"
+ ],
+ "Suzuki Alto": [
+  "Daihatsu Cuore"
+ ],
+ "Suzuki Cultus": [
+  "Daihatsu Cuore",
+  "Suzuki Swift"
+ ],
+ "Suzuki Every": [
+  "Toyota Hiace"
+ ],
+ "Suzuki FX": [
+  "Daihatsu Charade",
+  "Suzuki Mehran"
+ ],
+ "Suzuki Mehran": [
+  "Daihatsu Charade",
+  "Daihatsu Cuore",
+  "Suzuki FX"
+ ],
+ "Suzuki Ravi": [
+  "2-Axle Truck"
+ ],
+ "Suzuki Swift": [
+  "Suzuki Cultus",
+  "Toyota Passo"
+ ],
+ "Toyota Axio": [
+  "Toyota Corolla",
+  "Toyota Vitz"
+ ],
+ "Toyota Coaster": [
+  "Bus"
+ ],
+ "Toyota Corolla": [
+  "Daewoo Racer",
+  "Daihatsu Charade",
+  "Honda Civic",
+  "Toyota Axio",
+  "Toyota Premio"
+ ],
+ "Toyota Hiace": [
+  "Suzuki Every"
+ ],
+ "Toyota Hilux": [
+  "2-Axle Truck",
+  "Toyota Land Cruiser"
+ ],
+ "Toyota Land Cruiser": [
+  "Toyota Hilux"
+ ],
+ "Toyota Passo": [
+  "Daihatsu Cuore",
+  "Suzuki Swift",
+  "Toyota Vitz"
+ ],
+ "Toyota Premio": [
+  "Toyota Corolla"
+ ],
+ "Toyota Vitz": [
+  "Daihatsu Mira",
+  "Toyota Axio",
+  "Toyota Passo"
+ ]
+}
