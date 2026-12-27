@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "platewatch"
+version = "0.1.0"
+description = "Verification layer that stops e-challans reaching the wrong vehicle owner"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Muhammad Hammad Latif"}]
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+models = ["ultralytics", "timm", "torch", "torchvision", "fast-plate-ocr[onnx]", "opencv-python", "pillow"]
+app = ["streamlit", "pandas"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["platewatch*"]
+
+[tool.setuptools.package-data]
+platewatch = ["confusable.json"]
